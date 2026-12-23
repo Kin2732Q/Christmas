@@ -1,0 +1,6 @@
+node_modules/
+alpine-stage9/_dev/cdp-*/
+_dev/cdp-*/
+*.log
+Thumbs.db
+Desktop.ini
