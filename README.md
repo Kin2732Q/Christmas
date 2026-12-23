@@ -180,5 +180,5 @@ node alpine-stage9/_dev/s20_p2p_test.mjs              # WebRTC P2P + 回退
 
 - License: [MIT](LICENSE)。
 - 制作 / 设计 / 文案 / 测试：[Zephyr-9135](https://github.com/Kin2732Q)。
-- 灵感：2026 年 12 月初那些用代码写圣诞树的人。今年，我也想有一棵。
+- 初版场景来源：善良的台风眼
 - 祝你圣诞快乐，雪道见。 🎄
